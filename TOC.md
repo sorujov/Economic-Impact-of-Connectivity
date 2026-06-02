@@ -24,3 +24,9 @@
    1. Modelling methodology overview  
    2. References and data sources
 
+# Useful references:
+1. ICT and Economic Growth EVIDENCE FROM OECD COUNTRIES, INDUSTRIES AND FIRMS. https://www.oecd.org/content/dam/oecd/en/publications/reports/2003/07/ict-and-economic-growth_g1gh361b/9789264101296-en.pdf
+
+2. impact of broadband on the economy. https://www.itu.int/ITU-D/treg/broadband/ITU-BB-Reports_Impact-of-Broadband-on-the-Economy.pdf
+
+3. Driving development: the impact of ICT investments on the digital economy. https://carrier.huawei.com/~/media/cnbgv2/download/winwin/43-en.pdf 
